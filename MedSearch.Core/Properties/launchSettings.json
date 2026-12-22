@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MedSearch.Core": {
+      "commandName": "Project"
+    },
+    "Профиль 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\Andrey\\Desktop\\coursework comleted\\MedSearch\\MedSearch.Ui\\Program.cs"
+    }
+  }
+}

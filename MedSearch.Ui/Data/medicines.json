@@ -1,0 +1,65 @@
+[
+  {
+    "Name": "Нурофен",
+    "ActiveSubstance": "Ибупрофен",
+    "Manufacturer": "Рекитт",
+    "Form": "таблетки",
+    "Price": 289,
+    "RequiresPrescription": false,
+    "Purpose": "от боли и температуры"
+  },
+  {
+    "Name": "Ибупрофен",
+    "ActiveSubstance": "Ибупрофен",
+    "Manufacturer": "Фармстандарт",
+    "Form": "таблетки",
+    "Price": 115,
+    "RequiresPrescription": false,
+    "Purpose": "от боли и температуры"
+  },
+  {
+    "Name": "Парацетамол",
+    "ActiveSubstance": "Парацетамол",
+    "Manufacturer": "Фармстандарт",
+    "Form": "таблетки",
+    "Price": 75,
+    "RequiresPrescription": false,
+    "Purpose": "от боли и температуры"
+  },
+  {
+    "Name": "Но-шпа",
+    "ActiveSubstance": "Дротаверин",
+    "Manufacturer": "Хиноин",
+    "Form": "таблетки",
+    "Price": 180,
+    "RequiresPrescription": false,
+    "Purpose": "от спазмов"
+  },
+  {
+    "Name": "Диклофенак",
+    "ActiveSubstance": "Диклофенак",
+    "Manufacturer": "Озон",
+    "Form": "мазь",
+    "Price": 210,
+    "RequiresPrescription": false,
+    "Purpose": "от боли в суставах"
+  },
+  {
+    "Name": "Цефтриаксон",
+    "ActiveSubstance": "Цефтриаксон",
+    "Manufacturer": "Биосинтез",
+    "Form": "инъекции",
+    "Price": 95,
+    "RequiresPrescription": true,
+    "Purpose": "антибактериальное средство"
+  },
+  {
+    "Name": "Амбробене",
+    "ActiveSubstance": "Амброксол",
+    "Manufacturer": "Меркле",
+    "Form": "сироп",
+    "Price": 320,
+    "RequiresPrescription": false,
+    "Purpose": "от кашля"
+  }
+]
